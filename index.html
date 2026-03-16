@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Startup Growth - Epixelab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        /* Page Load Animation */
+        opacity: 0;
+        animation: fadeInPage 1s ease-in-out forwards;
+        overflow-x: hidden; /* Prevent horizontal scroll on animations */
+      }
+
+      @keyframes fadeInPage {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Custom button hover effect */
+      .btn-hover {
+        transition: all 0.3s ease;
+      }
+      .btn-hover:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px -10px rgba(255, 106, 0, 0.5);
+      }
+    </style>
+  </head>
+  <body class="bg-white text-slate-900">
+    
+    <nav class="max-w-[1170px] mx-auto py-6 flex items-center justify-between px-4">
+      <div data-aos="fade-down">
+        <img class="w-1/2 lg:w-full" src="/src/Logo.png" alt="Logo" />
+      </div>
+
+      <div class="hidden lg:flex items-center gap-6 text-sm font-medium text-gray-600">
+        <a href="#" class="hover:text-orange-500 transition-colors">Home</a>
+        <a href="#" class="hover:text-orange-500 transition-colors">About Us</a>
+        <a href="#" class="hover:text-orange-500 transition-colors">Our App</a>
+        <a href="#" class="hover:text-orange-500 transition-colors">Contacts</a>
+      </div>
+      
+      <div class="flex justify-end items-center gap-4 w-1/2 md:w-auto" data-aos="fade-down" data-aos-delay="100">
+        <button class="text-sm font-semibold hover:text-orange-500 transition-colors">Log in</button>
+        <button class="bg-orange-500 text-white px-4 py-1.5 md:px-6 md:py-2.5 rounded-lg font-semibold hover:bg-orange-600 transition-all active:scale-95 shadow-md">
+          Sign up
+        </button>
+      </div>
+    </nav>
+
+    <header class="max-w-[1170px] mx-auto px-4 pt-12 lg:pb-16 md:pt-20">
+      <div class="flex flex-col space-y-8 lg:space-y-0 lg:flex-row items-center">
+        <div class="w-full lg:w-1/2 text-center lg:text-left" data-aos="fade-right" data-aos-duration="1000">
+          <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight text-[#0F172A]">
+            We boost <br class="hidden md:block" />
+            growth for your <br class="hidden md:block" />
+            <span class="text-[#0F172A]">startup business</span>
+          </h1>
+          <p class="mt-6 text-gray-600 text-lg leading-relaxed max-w-lg mx-auto lg:mx-0">
+            Our goal is top at the heart of creativity services industry as a
+            digital creator. In has a after comment
+          </p>
+
+          <div class="mt-10 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6">
+            <button class="w-full sm:w-auto bg-orange-500 text-white px-8 py-4 rounded-xl font-bold shadow-lg shadow-orange-200 hover:scale-105 transition active:scale-95">
+              Get Started
+            </button>
+            <button class="flex items-center gap-3 font-semibold text-gray-700 hover:text-orange-500 group transition-all">
+              <img src="/src/Learn More icon.png" alt="learn More" class="group-hover:translate-x-1 transition-transform" />
+              Learn More
+            </button>
+          </div>
+        </div>
+
+        <div class="w-full lg:w-1/2 relative flex justify-center lg:justify-end" data-aos="zoom-in" data-aos-duration="1200">
+          <img src="/src/header-img.png" alt="header-image" class="hover:rotate-1 transition-transform duration-500" />
+        </div>
+      </div>
+    </header>
+
+    <section class="py-20 px-4">
+      <div class="max-w-[1170px] mx-auto text-center">
+        <span class="text-xs font-bold tracking-[0.2em] text-gray-400 uppercase" data-aos="fade-up">Service</span>
+        <h2 class="mt-4 text-3xl md:text-5xl font-bold text-[#0F172A]" data-aos="fade-up" data-aos-delay="100">
+          Our Vision & Our Goal
+        </h2>
+
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div data-aos="fade-up" data-aos-delay="200" class="bg-white p-10 rounded-[40px] shadow-[0_20px_50px_rgba(0,0,0,0.05)] flex flex-col items-center group hover:shadow-[0_30px_60px_rgba(0,0,0,0.1)] transition-all duration-500 hover:-translate-y-3">
+            <div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-8 bg-slate-50 group-hover:bg-orange-50 transition-colors">
+              <img src="/src/Activity.svg" alt="" class="group-hover:scale-110 transition-transform">
+            </div>
+            <h3 class="text-2xl font-bold text-[#0F172A] mb-4">Graphic Design</h3>
+            <p class="text-gray-500 leading-relaxed mb-8">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque dui mi, bibendum eu erat id.
+            </p>
+            <button class="bg-[#FF6A00] text-white px-8 py-3 rounded-xl font-bold hover:bg-orange-600 transition-all btn-hover">
+              Learn More
+            </button>
+          </div>
+
+          <div data-aos="fade-up" data-aos-delay="300" class="bg-white p-10 rounded-[40px] shadow-[0_20px_50px_rgba(0,0,0,0.05)] flex flex-col items-center group hover:shadow-[0_30px_60px_rgba(0,0,0,0.1)] transition-all duration-500 hover:-translate-y-3">
+            <div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-8 bg-slate-50 group-hover:bg-orange-50 transition-colors">
+              <img src="/src/Video.svg" alt="" class="group-hover:scale-110 transition-transform">
+            </div>
+            <h3 class="text-2xl font-bold text-[#0F172A] mb-4">Video Editing</h3>
+            <p class="text-gray-500 leading-relaxed mb-8">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque dui mi, bibendum eu erat id.
+            </p>
+            <button class="bg-[#FF6A00] text-white px-8 py-3 rounded-xl font-bold hover:bg-orange-600 transition-all btn-hover">
+              Learn More
+            </button>
+          </div>
+
+          <div data-aos="fade-up" data-aos-delay="400" class="bg-white p-10 rounded-[40px] shadow-[0_20px_50px_rgba(0,0,0,0.05)] flex flex-col items-center group hover:shadow-[0_30px_60px_rgba(0,0,0,0.1)] transition-all duration-500 hover:-translate-y-3">
+            <div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-8 bg-slate-50 group-hover:bg-orange-50 transition-colors">
+              <img src="/src/Chart.svg" alt="" class="group-hover:scale-110 transition-transform">
+            </div>
+            <h3 class="text-2xl font-bold text-[#0F172A] mb-4">Digital Marketing</h3>
+            <p class="text-gray-500 leading-relaxed mb-8">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque dui mi, bibendum eu erat id.
+            </p>
+            <button class="bg-[#FF6A00] text-white px-8 py-3 rounded-xl font-bold hover:bg-orange-600 transition-all btn-hover">
+              Learn More
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-6 lg:py-24 px-4 bg-white overflow-hidden">
+      <div class="max-w-[1170px] mx-auto">
+        <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+          <div class="w-full lg:w-5/12 order-2 lg:order-1" data-aos="fade-right">
+            <h2 class="text-3xl md:text-4xl font-bold text-[#1E0E62] leading-tight">
+              Many Blocks and <br class="hidden md:block"> Components
+            </h2>
+            <p class="mt-6 text-gray-400 text-lg leading-relaxed max-w-md">
+              Startup Framework contains components and complex blocks which can easily be integrated into almost any design.
+            </p>
+            <div class="mt-6 lg:mt-20">
+              <a href="#" class="inline-block border-2 border-gray-100 px-10 py-3 rounded-full text-[#1E0E62] font-semibold hover:bg-gray-100 hover:border-gray-300 transition-all duration-300 hover:scale-105">
+                Explore
+              </a>
+            </div>
+          </div>
+          <div class="w-full lg:w-7/12 order-1 lg:order-2" data-aos="fade-left">
+            <img src="/src/Video Player.png" alt="" class="rounded-xl shadow-2xl hover:scale-[1.02] transition-transform duration-500">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-white px-4">
+      <div class="max-w-[1170px] mx-auto">
+        <div class="text-center mb-20" data-aos="fade-up">
+          <span class="text-[10px] font-bold tracking-[0.4em] text-gray-400 uppercase">Testimonials</span>
+          <h2 class="mt-4 text-4xl md:text-5xl font-semibold text-[#1E1B4B]">What Clients say about us</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-x-20 gap-y-16">
+          <div class="flex flex-col sm:flex-row gap-6 items-start" data-aos="fade-up" data-aos-delay="100">
+            <img src="/src/Userpic.png" alt="Rayhan" class="w-16 h-16 rounded-xl object-cover hover:scale-110 transition-transform">
+            <div class="flex-1">
+              <p class="text-[#1E1B4B] text-lg leading-relaxed">Get a fully retina ready site when you build with Startup Framework. Websites look sharper and more gorgeous.</p>
+              <h4 class="mt-4 text-[11px] font-black tracking-[0.25em] text-gray-300 uppercase">Rayhan Curran</h4>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-6 items-start" data-aos="fade-up" data-aos-delay="200">
+            <img src="/src/Mask.png" alt="Kayley" class="w-16 h-16 rounded-xl object-cover hover:scale-110 transition-transform">
+            <div class="flex-1">
+              <p class="text-[#1E1B4B] text-lg leading-relaxed">As a business targeting high net worth individuals, we were looking for a slick, cool and minimalistic design.</p>
+              <h4 class="mt-4 text-[11px] font-black tracking-[0.25em] text-gray-300 uppercase">Kayley Frame</h4>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-6 items-start" data-aos="fade-up" data-aos-delay="100">
+            <img src="/src/Userpic (1).png" alt="Gene" class="w-16 h-16 rounded-xl object-cover hover:scale-110 transition-transform">
+            <div class="flex-1">
+              <p class="text-[#1E1B4B] text-lg leading-relaxed">The most important part of the Startup Framework is the samples and ease of use.</p>
+              <h4 class="mt-8 text-[11px] font-black tracking-[0.25em] text-gray-300 uppercase">Gene Whitfield</h4>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-6 items-start" data-aos="fade-up" data-aos-delay="200">
+            <img src="/src/Userpic (2).png" alt="Allan" class="w-16 h-16 rounded-xl object-cover hover:scale-110 transition-transform">
+            <div class="flex-1">
+              <p class="text-[#1E1B4B] text-lg leading-relaxed">I've built my website with Startup just in one day, and it was ready-to-go immediately.</p>
+              <h4 class="mt-8 text-[11px] font-black tracking-[0.25em] text-gray-300 uppercase">Allan Kim</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4 lg:py-20 bg-white px-4">
+      <div class="max-w-[1170px] mx-auto">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <span class="text-[10px] font-bold tracking-[0.4em] text-gray-400 uppercase">Our Team</span>
+          <h2 class="mt-4 text-4xl md:text-5xl font-semibold text-[#1E1B4B]">Meet The Team</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="flip-left" data-aos-delay="100">
+            <div class="p-12 flex flex-col items-center text-center">
+              <img src="/src/Userpic copy.png" alt="Vanessa" class="w-24 h-24 rounded-full object-cover mb-6 ring-4 ring-slate-50">
+              <h3 class="text-xl font-bold text-[#1E1B4B]">Vanessa Laird</h3>
+              <p class="mt-2 text-[10px] font-bold tracking-widest text-gray-400 uppercase">UI Designer</p>
+            </div>
+            <div class="grid grid-cols-3 border-t border-gray-100 h-14">
+              <div class="border-r border-gray-100 flex items-center justify-center hover:bg-slate-50 cursor-pointer transition-colors"></div>
+              <div class="border-r border-gray-100 flex items-center justify-center hover:bg-slate-50 cursor-pointer transition-colors"></div>
+              <div class="flex items-center justify-center hover:bg-slate-50 cursor-pointer transition-colors"></div>
+            </div>
+          </div>
+          <div class="border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="flip-left" data-aos-delay="200">
+            <div class="p-12 flex flex-col items-center text-center">
+              <img src="/src/Userpic (3).png" alt="Mason" class="w-24 h-24 rounded-full object-cover mb-6 ring-4 ring-slate-50">
+              <h3 class="text-xl font-bold text-[#1E1B4B]">Mason Campbell</h3>
+              <p class="mt-2 text-[10px] font-bold tracking-widest text-gray-400 uppercase">UI Designer</p>
+            </div>
+            <div class="grid grid-cols-3 border-t border-gray-100 h-14">
+              <div class="border-r border-gray-100 flex items-center justify-center hover:bg-slate-50 cursor-pointer"></div>
+              <div class="border-r border-gray-100 flex items-center justify-center hover:bg-slate-50 cursor-pointer"></div>
+              <div class="flex items-center justify-center hover:bg-slate-50 cursor-pointer"></div>
+            </div>
+          </div>
+          <div class="border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-aos="flip-left" data-aos-delay="300">
+            <div class="p-12 flex flex-col items-center text-center">
+              <img src="/src/Userpic (4).png" alt="Irea" class="w-24 h-24 rounded-full object-cover mb-6 ring-4 ring-slate-50">
+              <h3 class="text-xl font-bold text-[#1E1B4B]">Irea Evans</h3>
+              <p class="mt-2 text-[10px] font-bold tracking-widest text-gray-400 uppercase">Client Manager</p>
+            </div>
+            <div class="grid grid-cols-3 border-t border-gray-100 h-14">
+              <div class="border-r border-gray-100 flex items-center justify-center hover:bg-slate-50 cursor-pointer"></div>
+              <div class="border-r border-gray-100 flex items-center justify-center hover:bg-slate-50 cursor-pointer"></div>
+              <div class="flex items-center justify-center hover:bg-slate-50 cursor-pointer"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-10 lg:py-20 bg-white px-4 overflow-hidden">
+      <div class="max-w-[1170px] mx-auto bg-slate-50 rounded-[40px] p-8 lg:p-20" data-aos="zoom-in-up">
+        <div class="text-center mb-12 lg:mb-20">
+          <span class="text-[10px] font-bold tracking-[0.4em] text-gray-400 uppercase">Join Us</span>
+          <h2 class="mt-4 text-4xl md:text-5xl font-semibold text-[#1E1B4B]">Subscribe Our Newsletter</h2>
+        </div>
+
+        <div class="flex flex-col lg:flex-row items-center justify-between">
+          <div class="w-full lg:w-[421px]" data-aos="fade-right" data-aos-delay="200">
+            <img class="mx-auto lg:mx-0 hover:scale-105 transition-transform" src="/src/inbox.png" alt="">
+          </div>
+
+          <div class="w-full lg:w-[684px] text-center lg:text-left mt-10 lg:mt-0" data-aos="fade-left" data-aos-delay="300">
+            <p class="text-gray-500 text-lg leading-relaxed mb-10">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <div class="space-y-6">
+              <input type="email" placeholder="Your E-mail here..." class="w-full px-8 py-5 rounded-full border border-gray-200 bg-white text-gray-700 focus:ring-2 focus:ring-orange-500 outline-none transition-all shadow-sm">
+              <button class="w-full bg-[#FF6A00] text-white font-bold py-4 rounded-xl shadow-lg hover:bg-orange-600 hover:scale-[1.01] transition-all active:scale-95">
+                Subscribe Our Newsletter
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-white pt-12 pb-8 px-4" data-aos="fade-in">
+      <div class="max-w-[1170px] mx-auto">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-8 pb-8">
+          <div class="flex flex-col md:flex-row items-center gap-4 md:gap-12">
+            <img class="w-[111px]" src="/src/Logo.png" alt="">
+            <p class="text-sm text-[#1E0E62] font-medium">© 2026 Epixelab. All rights reserved.</p>
+          </div>
+
+          <nav class="flex flex-wrap justify-center gap-6 md:gap-10 text-sm font-semibold text-[#1E1B4B]">
+            <a href="#" class="hover:text-orange-500 transition-colors">Portfolio</a>
+            <a href="#" class="hover:text-orange-500 transition-colors">How it Works</a>
+            <a href="#" class="hover:text-orange-500 transition-colors">Pricing</a>
+            <a href="#" class="hover:text-orange-500 transition-colors">About</a>
+            <a href="#" class="hover:text-orange-500 transition-colors">Login</a>
+          </nav>
+        </div>
+
+        <div class="w-full h-px bg-gray-100"></div>
+
+        <div class="mt-8">
+          <p class="text-sm text-gray-400 leading-relaxed max-w-2xl text-center lg:text-left">
+            Startup Framework contains components and complex blocks which can easily be integrated into almost any design.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      // Initialize AOS with customized settings
+      AOS.init({
+        duration: 800,   // Animation length in ms
+        once: true,      // Animation happens only once while scrolling down
+        offset: 120,     // Trigger point from bottom of screen
+        easing: 'ease-out-cubic'
+      });
+    </script>
+  </body>
+</html>
